@@ -1,4 +1,4 @@
-#### A.3 Implementing your own protocols
+# Implementing your own protocols
 
 The `template` folder contains an  initial setup for implementing your own programs. It contains some boilerplate files:
 * `Makefile` --to compile the program
